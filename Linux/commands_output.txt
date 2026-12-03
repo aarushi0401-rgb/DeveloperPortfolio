@@ -1,0 +1,120 @@
+===== 1. ls -la ~ =====
+total 14704
+drwxr-x---+  61 arjunaarushi  staff     1952 Dec  3 17:38 .
+drwxr-xr-x    5 root          admin      160 Sep  5 01:28 ..
+-r--------    1 arjunaarushi  staff        7 Nov  2  2025 .CFUserTextEncoding
+-rw-r--r--@   1 arjunaarushi  staff    30724 Dec  3 16:32 .DS_Store
+drwx------+ 154 arjunaarushi  staff     4928 Dec  3 16:15 .Trash
+-rw-------    1 arjunaarushi  staff        4 Nov 28 21:38 .bash_history
+-rw-r--r--@   1 arjunaarushi  staff       32 Nov  5  2025 .botid
+-rw-r--r--@   1 arjunaarushi  staff       13 Nov  5  2025 .chost
+drwx------    4 arjunaarushi  staff      128 Nov 25 17:02 .copilot
+-rw-r--r--    1 arjunaarushi  staff      258 Nov 21 23:01 .gitconfig
+-rw-------    1 arjunaarushi  staff       20 Nov 21 23:02 .lesshst
+-rw-r--r--@   1 arjunaarushi  staff     1495 Jul 19 23:35 .mailcap
+-rw-r--r--@   1 arjunaarushi  staff      764 Jul 19 23:35 .mime.types
+-rw-r--r--@   1 arjunaarushi  staff       10 Nov  5  2025 .pwd
+-rw-r--r--@   1 arjunaarushi  staff        1 Nov  7  2025 .uninstalled
+-rw-r--r--@   1 arjunaarushi  staff        4 Nov  5  2025 .username
+-rw-------    1 arjunaarushi  staff     1245 Dec  2 21:21 .viminfo
+drwxr-xr-x    5 arjunaarushi  staff      160 Nov 25 17:02 .vscode
+drwxr-xr-x    3 arjunaarushi  staff       96 Nov 25 17:02 .vscode-shared
+-rw-r--r--    1 arjunaarushi  staff      166 Nov  2  2025 .zprofile
+-rw-------    1 arjunaarushi  staff    37756 Dec  3 17:34 .zsh_history
+drwx------   53 arjunaarushi  staff     1696 Dec  3 17:34 .zsh_sessions
+-rw-r--r--@   1 arjunaarushi  staff   474303 Oct 30 14:08 BPHARM.pdf
+drwxr-xr-x    3 arjunaarushi  staff       96 Dec  1 14:33 CS CAPESTONE
+-rw-r--r--@   1 arjunaarushi  staff   129424 Oct 13 19:04 CSE102_Web_Dev_I_Mid_Term_Question_Bank_2026-27.pdf
+drwx------@  39 arjunaarushi  staff     1248 Dec  3 16:45 Desktop
+drwx------+  44 arjunaarushi  staff     1408 Dec  3 15:41 Documents
+drwx------+ 325 arjunaarushi  staff    10400 Dec  3 17:22 Downloads
+drwxr-xr-x    4 arjunaarushi  staff      128 Nov 21 19:20 GitHubLabProject
+drwxr-xr-x    7 arjunaarushi  staff      224 Dec  3 17:33 GitHubProjects
+drwxr-xr-x    3 arjunaarushi  staff       96 Sep  9 20:05 HTML BASICS
+drwx------@  92 arjunaarushi  staff     2944 Jul 22 17:25 Library
+drwxr-xr-x    8 arjunaarushi  staff      256 Oct 11 22:05 MATRIX
+drwx------    6 arjunaarushi  staff      192 Mar 10  2026 Movies
+drwx------+   5 arjunaarushi  staff      160 Aug  1 18:27 Music
+drwxr-xr-x    4 arjunaarushi  staff      128 Nov 21 18:38 MyGitProject
+-rw-r--r--@   1 arjunaarushi  staff     9717 Nov 16 21:51 Netflix-Symbol.png
+-rw-r--r--@   1 arjunaarushi  staff    44337 Nov 16 23:22 Netflix_logo.png
+lrwxr-xr-x    1 arjunaarushi  staff       58 Jun 30 16:50 OneDrive -> /Users/arjunaarushi/Library/CloudStorage/OneDrive-Personal
+-rw-r--r--@   1 arjunaarushi  staff  5770757 Nov 16 12:06 PRESENTATION GROUP 2.pdf
+drwx------+  21 arjunaarushi  staff      672 Dec  3 15:48 Pictures
+drwxr-xr-x+   4 arjunaarushi  staff      128 Nov  2  2025 Public
+-rw-r--r--@   1 arjunaarushi  staff    17274 Oct 14 21:08 QUESTION BANK CFCP.docx
+drwxr-xr-x    3 arjunaarushi  staff       96 Nov 29 18:44 RAR
+-rw-r--r--@   1 arjunaarushi  staff    36984 Oct  8 13:40 UI_UX_Mid_Term_Essentials.pdf
+-rw-r--r--@   1 arjunaarushi  staff   133630 Nov 16 14:59 casestudy.pdf
+drwxr-xr-x    4 arjunaarushi  staff      128 Dec  2 13:38 cse103_backups
+drwxr-xr-x    4 arjunaarushi  staff      128 Dec  2 13:18 cse103_lab
+drwxr-xr-x   16 arjunaarushi  staff      512 Oct 13 01:32 firstprogram.py
+drwxr-xr-x    3 arjunaarushi  staff       96 Nov 21 19:15 githubproject
+-rw-r--r--@   1 arjunaarushi  staff    76686 Nov  5 19:50 mehndi.jpg
+-rw-------    1 arjunaarushi  staff        1 Nov  5  2025 nohup.out
+-rw-r--r--@   1 arjunaarushi  staff   624869 Oct 30 13:52 para.pdf
+drwxr-xr-x    6 arjunaarushi  staff      192 Oct  1 21:27 portfolio project
+drwxr-xr-x    6 arjunaarushi  staff      192 Nov 28 15:51 portfolio-project
+-rwxr-xr-x    1 arjunaarushi  staff    33432 Dec  3 16:05 program
+-rw-r--r--    1 arjunaarushi  staff      104 Dec  3 16:13 program.c
+-rw-r--r--    1 arjunaarushi  staff       54 Dec  3 16:13 program.py
+drwxr-xr-x   19 arjunaarushi  staff      608 Oct 12 20:33 python unit 1
+-rw-r--r--@   1 arjunaarushi  staff    16123 Oct 14 21:08 unix important notes.......docx
+drwxr-xr-x    5 arjunaarushi  staff      160 Nov 21 23:17 zoshimaproject
+
+===== 2. ps aux | head -10 =====
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_windowserver      402  11.9  1.3 436394336 216688   ??  Ss   Tue02PM  87:59.38 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+arjunaarushi     26458   7.7  5.3 1953305392 894000   ??  S     5:34PM   0:44.55 /Volumes/VS Code/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/Users/arjunaarushi/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Volumes/VS Code/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1796257695776397 --launch-time-ticks=41771529715 --shared-files --field-trial-handle=1718379636,r,7216212131763698622,7883431147310341108,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,8645428416487683873,7028342417508247034,4 --trace-process-track-uuid=3190708990060038890 --vscode-window-config=vscode:4ac63a24-d9d0-42fb-b2bf-9a7affa5f44e --seatbelt-client=63
+arjunaarushi     26451   2.4  0.8 486388368 140544   ??  S     5:34PM   0:16.61 /Volumes/VS Code/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=gpu-process --user-data-dir=/Users/arjunaarushi/Library/Application Support/Code --gpu-preferences=SAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAAwAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=1718379636,r,7216212131763698622,7883431147310341108,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,8645428416487683873,7028342417508247034,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31
+arjunaarushi     26452   1.9  0.3 486031696  57440   ??  S     5:34PM   0:00.45 /Volumes/VS Code/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/arjunaarushi/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,7216212131763698622,7883431147310341108,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,8645428416487683873,7028342417508247034,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31
+_driverkit         522   1.8  0.3 435302928  42352   ??  Ss   Tue02PM  10:30.07 /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN com.apple.bcmwlan 0x100000c76 com.apple.DriverKit-AppleBCMWLAN
+arjunaarushi       692   1.7  0.4 435427232  75312   ??  S    Tue02PM  12:52.53 /usr/libexec/duetexpertd
+arjunaarushi     27025   1.6  2.7 436394688 457040   ??  S     5:39PM   0:24.76 /Applications/WhatsApp.app/Contents/MacOS/WhatsApp
+_mdnsresponder     487   1.3  0.1 435439552  22032   ??  Ss   Tue02PM   8:33.73 /usr/sbin/mDNSResponder
+arjunaarushi     26448   1.3  1.5 1949693888 257088   ??  S     5:34PM   0:17.78 /Volumes/VS Code/Visual Studio Code.app/Contents/MacOS/Code
+
+===== 3. df -h =====
+Filesystem                          Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                     228Gi    15Gi    92Gi    15%    459k  968M    0%   /
+devfs                              206Ki   206Ki     0Bi   100%     715     0  100%   /dev
+/dev/disk3s6                       228Gi    20Ki    92Gi     1%       0  968M    0%   /System/Volumes/VM
+/dev/disk3s2                       228Gi    15Gi    92Gi    15%    1.7k  968M    0%   /System/Volumes/Preboot
+/dev/disk3s4                       228Gi   962Mi    92Gi     2%     474  968M    0%   /System/Volumes/Update
+/dev/disk1s2                       500Mi   6.0Mi   483Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1                       500Mi   5.8Mi   483Mi     2%      36  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                       500Mi   916Ki   483Mi     1%      96  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                       228Gi   102Gi    92Gi    53%    589k  968M    0%   /System/Volumes/Data
+map auto_home                        0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/Applications/Savana.app/Wrapper   228Gi   101Gi    93Gi    53%    582k  976M    0%   /private/var/folders/0_/_0g33chn4f1_4dz9bdjtf_9m0000gn/X/B75CC9CE-F7A8-5D9D-B24F-C9839DE37D09
+/dev/disk4s1                       1.0Gi   948Mi    80Mi    93%    3.6k  4.3G    0%   /Volumes/VS Code
+/dev/disk2s1                       5.0Gi   2.4Gi   2.6Gi    48%      72   27M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1                       228Gi    15Gi    92Gi    15%    459k  968M    0%   /System/Volumes/Update/mnt1
+
+===== 4. free -h =====
+zsh: command not found: free
+
+===== 5. macOS Memory Information =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     6122.
+Pages active:                                 409014.
+Pages inactive:                               407105.
+Pages speculative:                              1149.
+Pages throttled:                                   0.
+Pages wired down:                             120610.
+Pages purgeable:                               43113.
+"Translation faults":                       78590260.
+Pages copy-on-write:                         2838523.
+Pages zero filled:                          77107406.
+Pages reactivated:                           1842617.
+Pages purged:                                2021387.
+File-backed pages:                            329418.
+Anonymous pages:                              487850.
+Pages stored in compressor:                   207156.
+Pages occupied by compressor:                  67635.
+Decompressions:                               576635.
+Compressions:                                1413644.
+Pageins:                                     2459795.
+Pageouts:                                      26532.
+Swapins:                                           0.
+Swapouts:                                          0.

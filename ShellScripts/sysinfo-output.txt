@@ -1,0 +1,32 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+
+Date and Time:
+Thu Dec  3 18:04:14 IST 2026
+
+Operating System:
+Darwin
+
+Kernel Information:
+25.6.0
+
+Computer Name:
+ARJUNs-MacBook-Air.local
+
+System Architecture:
+arm64
+
+Processor Information:
+Apple M2
+
+Memory Information:
+17179869184
+
+Disk Usage:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    15Gi    92Gi    15%    459k  968M    0%   /
+
+==================================
+       END OF REPORT
+==================================
