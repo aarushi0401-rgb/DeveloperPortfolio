@@ -56,3 +56,14 @@ Output File: sample-posts.json
 4. Conclusion
 
 Successfully accessed the GitHub REST API and JSONPlaceholder API, retrieved their responses, and stored the results in the project directory.
+
+5. Tools Used
+
+- macOS Terminal
+- cURL
+- Python JSON module
+- Git and GitHub
+
+6. Repository
+
+GitHub: https://github.com/aarushi0401-rgb/DeveloperPortfolio
