@@ -47,3 +47,35 @@ Contact
 Email: 2601410076@krmu.edu.in
 
 GitHub: aarushi0401-rgb
+
+
+
+How to Run the Project
+
+Run the System Information Script
+
+Open Terminal in the project directory and execute:
+
+chmod +x ShellScripts/sysinfo.sh
+./ShellScripts/sysinfo.sh
+
+Run the Backup Script
+
+chmod +x ShellScripts/backup.sh
+./ShellScripts/backup.sh
+
+View API Data
+
+The API responses are stored in:
+
+* API/github_profile.json
+* API/sample-posts.json
+
+To format the JSON files:
+
+python3 -m json.tool API/github_profile.json
+python3 -m json.tool API/sample-posts.json
+
+Learning Outcomes
+
+Through this portfolio, I practised Linux and macOS terminal commands, shell scripting, Git version control, GitHub repository management, and REST API interaction.
